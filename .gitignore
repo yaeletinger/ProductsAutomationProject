@@ -44,3 +44,4 @@ build/
 ### Logs / Appium ###
 *.log
 appium-server-logs/
+*.apk
